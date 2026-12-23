@@ -1,0 +1,13 @@
+2026-12-23 09:00:01 INFO [startup] Server listening on port 8080
+2026-12-23 09:01:12 INFO [auth] User login succeeded req-4010
+2026-12-23 09:02:45 WARN [cache] Redis latency spike: 185ms req-4051
+2026-12-23 09:03:10 INFO [orders] Created order #1024 req-4062
+2026-12-23 09:04:00 WARN [db] Connection pool at 85% capacity
+2026-12-23 09:04:15 ERROR [db] Timeout connecting to primary database req-4092
+2026-12-23 09:04:16 ERROR [orders] Failed to save order #1025: database unavailable req-4092
+2026-12-23 09:04:17 INFO [orders] Retrying order #1025 in 5s req-4092
+2026-12-23 09:04:22 ERROR [db] Timeout connecting to primary database req-4093
+2026-12-23 09:05:01 ERROR [db] Timeout connecting to primary database req-4094
+2026-12-23 09:05:10 CRITICAL [db] Primary database unreachable for 60s
+2026-12-23 09:06:00 INFO [db] Failover to replica completed
+2026-12-23 09:06:30 INFO [orders] Health check passed
